@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Forms</title>
+</head>
+
+<body>
+    <header>
+        <h1>HTML Forms</h1>
+        <hr>
+    </header>
+    <p><a href="index.html">Back to Home</a></p>
+    <hr>
+    <div>
+        <div>
+            <div>
+                <h2>Introduction to HTML Forms</h2>
+                <p>HTML forms are essential for collecting user input on web pages. Whether it's a search bar, a login
+                    screen, or a multi-field registration form, HTML forms play a key role in web interactions. They
+                    enable
+                    users to submit data, which can be processed, stored, or returned by a server.</p>
+            </div>
+            <div>
+                <h2>Why Do We Use Forms?</h2>
+                <p>Forms serve as the gateway between the user and the server, allowing for dynamic, interactive web
+                    experiences. They are crucial for tasks such as user authentication, data submission, feedback
+                    collection, and more. Simply put, forms make websites more engaging and functional.</p>
+            </div>
+            <div>
+                <h2>HTML Forms Structure:</h2>
+                <p>The fundamental structure of an HTML form is encapsulated within the <b>&lt;form&gt;</b> tags. Inside
+                    these tags, you'll place various form controls like text fields, checkboxes, radio buttons, and
+                    buttons
+                    for submitting the form.</p>
+                <pre>
+                    <code>
+                        &lt;form; action="/submit" method="post"&gt;
+                            &lt;!-- Text input for username --&gt;
+                            &lt;label&gt; for="username">Username:&lt;/label&gt;
+                            &lt;input type="text" id="username" name="username" required&gt;
+                        &lt;/form&gt;
+                    </code>
+                </pre>
+            </div>
+            <div>
+                <h2>How to Use Form Controls?</h2>
+                <p>The &lt;input&gt; tag is commonly used to create form controls. The attributes of this tag define the
+                    control's behavior.</p>
+                <pre>
+                    <code>
+                        &lt;input type="" name="" value=""&gt;
+                    </code>
+                </pre>
+                <div>
+                    <p>
+                        The "type" attribute specifies the type of input control (e.g., text, password, checkbox).
+                    </p>
+                    <p>
+                        The "name" attribute is used for identifying the control, especially when the data is sent to
+                        the server.
+                    </p>
+                    <p>
+                        The "value" attribute sets a default value for the control, which the user can overwrite.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div>
+            <div>
+                <h2>HTML Input Types</h2>
+                <p>
+                    Input types in HTML forms are the backbone of interactive web applications. They allow users to send
+                    information to web servers for various purposes like searching, logging in, or providing feedback.
+                    In this blog, we'll explore common HTML input types: text, password, radio, and checkbox.
+                </p>
+            </div>
+            <div>
+                <h2>Text Input</h2>
+                <p>The text input type is the most basic form of input and is widely used for collecting simple text
+                    data.</p>
+                <pre>
+                    <code>
+                        &lt;input type="text" name="username" placeholder="Enter your username"&gt;
+                    </code>
+                </pre>
+                <p>In the above example, the placeholder attribute provides a hint to the user about what to enter.</p>
+            </div>
+            <div>
+                <h2>Password Input</h2>
+                <p>
+                    The password input type is similar to the text type but hides the characters entered by the user for
+                    security reasons.
+                </p>
+                <pre>
+                    <code>
+                        &lt;input type="password" name="password" placeholder="Enter your password"&gt;
+                    </code>
+                </pre>
+            </div>
+            <div>
+                <h2>Radio Buttons</h2>
+                <p>Radio buttons are used when you want the user to select only one option from a set of choices.</p>
+                <pre>
+                    <code>
+                        &lt;input type="radio" id="male" name="gender" value="male"&gt;
+                        &lt;label for="male">Male&lt;/label&gt;
+                        &lt;input type="radio" id="female" name="gender" value="female"&gt;
+                        &lt;label for="female">Female&lt;/label&gt;
+                    </code>
+                </pre>
+            </div>
+            <div>
+                <h2>More Input Types</h2>
+                <p>Here is a comprehensive list of input types you can use in HTML:</p>
+                <table border="1" cellpadding="8" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>Input Type</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>text</td>
+                            <td>Allows the user to type a single line of text.</td>
+                        </tr>
+                        <tr>
+                            <td>password</td>
+                            <td>Allows the user to type a password.</td>
+                        </tr>
+                        <tr>
+                            <td>submit</td>
+                            <td>Represents a button that, when pressed, submits the form.</td>
+                        </tr>
+                        <tr>
+                            <td>reset</td>
+                            <td>Represents a button that, when pressed, resets all the form controls to their initial
+                                values.</td>
+                        </tr>
+                        <tr>
+                            <td>radio</td>
+                            <td>Represents an option in a set of options that are mutually exclusive with each other.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>checkbox</td>
+                            <td>Represents an option in a set that may be selected independently of other options.</td>
+                        </tr>
+                        <tr>
+                            <td>button</td>
+                            <td>Represents a clickable button.</td>
+                        </tr>
+                        <tr>
+                            <td>color</td>
+                            <td>Allows the user to select a color.</td>
+                        </tr>
+                         <tr>
+                            <td>date</td>
+                            <td>Allows the user to select a date.</td>
+                        </tr>
+                         <tr>
+                            <td>datetime-local</td>
+                            <td>Allows the user to select a date and time with no time zone.</td>
+                        </tr>
+                         <tr>
+                            <td>email</td>
+                            <td>Allows the user to enter an email address.</td>
+                        </tr>
+                         <tr>
+                            <td>file</td>
+                            <td>Allows the user to select one or more files from their device storage.</td>
+                        </tr>
+                         <tr>
+                            <td>hidden</td>
+                            <td>Represents a value that is not displayed but is submitted to the server.</td>
+                        </tr>
+                         <tr>
+                            <td>image</td>
+                            <td>Defines an image that acts as a submit button.</td>
+                        </tr>
+                         <tr>
+                            <td>month</td>
+                            <td>Allows the user to select a month and year.</td>
+                        </tr>
+                         <tr>
+                            <td>number</td>
+                            <td>Allows the user to enter a number.</td>
+                        </tr>
+                         <tr>
+                            <td>range</td>
+                            <td>Allows the user to select a number from a range.</td>
+                        </tr>
+                         <tr>
+                            <td>search</td>
+                            <td>Allows the user to enter a search query string.</td>
+                        </tr>
+                         <tr>
+                            <td>tel</td>
+                            <td>Allows the user to enter a telephone number.</td>
+                        </tr>
+                         <tr>
+                            <td>time</td>
+                            <td>Allows the user to select a time.</td>
+                        </tr>
+                         <tr>
+                            <td>url</td>
+                            <td>Allows the user to enter a URL.</td>
+                        </tr>
+                         <tr>
+                            <td>week</td>
+                            <td>Allows the user to select a week.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <hr>
+        <div>
+            <div>
+                <h2>Textarea & Select</h2>
+                <p>
+                    In addition to the basic input types, HTML forms offer other controls like textarea and select for richer user interaction. These elements allow for more complex data collection and provide a better user experience. In this blog, we will dive into these form controls and provide examples.
+                </p>
+            </div>
+            <div>
+                <h2>The Textarea Element</h2>
+                <p>
+                    The textarea element is used when you need multiline text input from the user. This is particularly useful for comments, reviews, or any other type of input where the length is unpredictable.
+                </p>
+                <pre>
+                    <code>
+                        &lt;textarea name="comment" rows="4" cols="50"&gt;
+                            Enter your comment here...
+                        &lt;/textarea&gt;
+                    </code>
+                </pre>
+                <p>The rows and cols attributes define the visible dimensions of the textarea.</p>
+            </div>
+            <div>
+                <h2>The Select Element</h2>
+                <p>The select element creates a dropdown menu for the user. It is useful when you have a predefined list of options for the user to choose from.</p>
+                <pre>
+                    <code>
+                        &lt;select name="fruits"&gt;
+                            &lt;option value="apple">Apple&lt;/option&gt;
+                            &lt;option value="banana">Banana&lt;/option&gt;
+                            &lt;option value="cherry">Cherry&lt;/option&gt;
+                        &lt;/select&gt;
+                    </code>
+                </pre>
+                <p>Each option inside the select tag represents an item in the dropdown list.</p>
+            </div>
+        </div>
+    </div>
+    <hr>
+     <button><a href="/tables.html">&#8592;Back</a></button>
+    <button><a href="/elements.html">Next&#8594;</a></button>
+</body>
+
+</html>

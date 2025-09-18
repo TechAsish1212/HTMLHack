@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Hack</title>
+</head>
+
+<body>
+    <header>
+        <h1>Introduction To Internet</h1>
+        <hr>
+    </header>
+
+    <p><a href="index.html">Back to Home</a></p>
+    <hr>
+    <div>
+        <div id="internet">
+            <div>
+                <h3><u>Internet</u></h3>
+                <p>
+                    The internet is the world's largest global network of interconnected computers and devices, allowing
+                    billions of users to share information, communicate, and access a wide range of services like web
+                    browsing, email, and streaming media. It works by using a set of communication protocols (TCP/IP) to
+                    exchange data between these connected networks, traveling through physical cables and wireless
+                    signals.
+                </p>
+                <img src="/photo/internet1.png" alt="internet1 photo" height="300" width="300">
+            </div>
+            <div>
+                <h3><u>How internet works</u></h3>
+                <ul>
+                    <li>
+                        <p>
+                            Data is broken into "bits" and sent via light or electricity through physical cables (like
+                            fiber optics) or wireless signals.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Protocols, most notably TCP/IP, act as a universal language that allows different devices
+                            and networks to communicate.
+                        </p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <div id="dns">
+            <div>
+                <h3><u>Understanding DNS</u></h3>
+                <p>
+                    The Domain Name System (DNS) is like the phonebook of the internet. It converts human-readable
+                    domain names (e.g., coderarmy.in) into machine-readable IP addresses that computers use to identify
+                    each other on a network. When you enter a domain in your browser, DNS quickly locates the correct
+                    server by mapping the name to its IP address. Without DNS, users would need to memorize long strings
+                    of numbers for every website they visit, making web browsing extremely difficult.
+                </p>
+            </div>
+            <div>
+                <h3><u>How Does DNS Work?</u></h3>
+                <img src="/photo/internet2.png" alt="internet2 photo" height="400" width="700">
+                <div>
+                    <h3>Types of Domain Name System (DNS) Servers</h3>
+                    <div>
+                        <h4><u>Recursive DNS Resolver</u></h4>
+                        <p>
+                            The Recursive Resolver is the first server involved in the DNS query process. It acts as the
+                            middleman between the user’s device and the other DNS servers required to resolve a domain
+                            name.
+                        </p>
+                        <b><i>Role in DNS Resolution:</i></b>
+                        <ul>
+                            <li>
+                                <b>Client Interaction :-</b>
+                                <p> When you enter a domain name (e.g. www.coderarmy.in) into your browser, the request
+                                    is first sent to the recursive resolver. This is typically provided by your Internet
+                                    Service Provider (ISP) or a public DNS resolver like Google’s Public DNS (8.8.8.8).
+                                </p>
+                            </li>
+                            <li>
+                                <b>Recursive Queries :-</b>
+                                <p> The resolver doesn’t have the answer to the query stored. So, it performs recursive
+                                    queries, contacting other DNS servers in the hierarchy (Root, TLD, and
+                                    Authoritative) on behalf of the client to find the correct IP address for the
+                                    domain.</p>
+                            </li>
+                            <li>
+                                <b>DNS Caching :-</b>
+                                <p> To improve efficiency and reduce lookup times, the recursive resolver stores the
+                                    results of DNS queries in a cache for a period of time. This allows future requests
+                                    for the same domain to be resolved more quickly.</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4><u>Root Name Server</u></h4>
+                        <p>
+                            The Root Name Server is the first step in translating a domain name into an IP address. It
+                            sits at the top of the DNS hierarchy and is the reference point for all domain name lookups.
+                        </p>
+                        <b><i>Role in DNS Resolution:</i></b>
+                        <ul>
+                            <li>
+                                <b>Directing Traffic :-</b>
+                                <p> When a recursive resolver receives a DNS query, it first contacts one of the root
+                                    servers. The root server doesn’t know the IP address of the requested domain, but it
+                                    does know which Top-Level Domain (TLD) server (e.g., .com, .net, .org) should be
+                                    queried next.</p>
+                            </li>
+                            <li>
+                                <b>TLD Referral :-</b>
+                                <p> The root server responds by directing the recursive resolver to the appropriate TLD
+                                    server based on the domain extension (e.g., example.com is referred to the .com TLD
+                                    server).</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4><u>TLD Name Server</u></h4>
+                        <p>
+                            A TLD (Top-Level Domain) name server is a DNS server responsible for maintaining and
+                            providing information about domain names within a specific top-level domain, such as .com,
+                            .org, or .net.
+                        </p>
+                        <b><i>Role in DNS Resolution:</i></b>
+                        <ul>
+                            <li>
+                                <b>TLD-Specific Queries :-</b>
+                                <p> Once the recursive resolver has been referred to the TLD server by the root server,
+                                    it queries the TLD server for the IP address of the authoritative DNS server that
+                                    holds the specific domain name’s records.</p>
+                            </li>
+                            <li>
+                                <b>Maintaining Domain Directories :-</b>
+                                <p> TLD servers contain the directory for domains within a specific TLD, listing which
+                                    authoritative name servers should be contacted to resolve a specific domain.</p>
+                            </li>
+                        </ul>
+                        <b><i>Types of TLDs:</i></b>
+                        <ol>
+                            <li><b>Generic TLDs (gTLDs) :- </b> Common extensions like .com, .net, .org.</li>
+                            <li><b>Country-Code TLDs (ccTLDs) :-</b>Country-specific extensions like .us (United
+                                States), .uk (United Kingdom), .jp (Japan).</li>
+                            <li><b>Sponsored TLDs (sTLDs) :-</b>Sponsored by specific communities or organizations, such
+                                as .edu for educational institutions or .gov for government organizations.</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div id="ip">
+            <div>
+                <h3><u>IP Address</u></h3>
+                <p>An IP address, or Internet Protocol address, is a unique string of numbers assigned to each device
+                    connected to a computer network that uses the Internet Protocol for communication. It serves as an
+                    identifier that allows devices to send and receive data over the network, ensuring that this data
+                    reaches the correct destination.</p>
+            </div>
+            <div>
+                <b>Types of IP Address</b>
+                <div>
+                    <ol>
+                        <li>
+                            <b>Based on Addressing Scheme (IPv4 vs. IPv6)</b>
+                            <br>
+                            <div>
+                                <b>IPv4:</b>
+                                <p>This is the most common form of IP Address. It consists of four sets of numbers
+                                    separated by dots. For example, 192.158.1.38. Each set of numbers can range from 0
+                                    to 255. This format can support over 4 billion unique addresses.</p>
+                                <ul>
+                                    <li>
+                                        <p><b>Example of IPv4 Address:</b> 192.168.1.1</p>
+                                        <ul>
+                                            <li>192 is the first octet</li>
+                                            <li>168 is the second octet</li>
+                                            <li>1 is the third octet</li>
+                                            <li>1 is the fourth octet</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <br>
+                                <img src="/photo/internet3.png" alt="internet3 photo" height="300">
+                            </div>
+                            <br>
+                            <div>
+                                <b>IPv6:</b>
+                                <p>IPv6 addresses were created to deal with the shortage of IPv4 addresses. They use 128
+                                    bits instead of 32, offering a vastly greater number of possible addresses. These
+                                    addresses are expressed as eight groups of four hexadecimal digits, each group
+                                    representing 16 bits.</p>
+                                <ul>
+                                    <li>
+                                        <p><b>Example of IPv6 Address :-</b>2001:0DC8:E004:0001:0000:0000:0000:F00A</p>
+                                        <ul>
+                                            <li>Each group (like 2001, 0DC8, E004, etc.) represents a 16-bit block of
+                                                the address.</li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                                <br>
+                                <img src="/photo/internet4.png" alt="internet3 photo" height="300">
+                            </div>
+                            <br>
+                        </li>
+                        <li>
+                            <p><b>Based on Usage (Public vs. Private)</b></p>
+                            <div>
+                                <div>
+                                    <b><u>Public IP Address</u></b>
+                                    <ul>
+                                        <li><b>Global Scope:- </b>Global Scope: Unique across the entire internet. </li>
+                                        <li><b>Purpose:- </b> Used to identify your network when communicating with
+                                            other
+                                            devices on the internet. </li>
+                                        <li><b>Assigment:- </b>Assigned by your Internet Service Provider (ISP).</li>
+                                        <li><b>Uniqueness:- </b>Must be unique to avoid conflicts with other
+                                            internet-connected
+                                            devices. </li>
+                                    </ul>
+                                </div>
+                                <div>
+                                    <b><u>Private IP Address</u></b>
+                                    <ul>
+                                        <li><b>Local Scope :- </b>Unique only within your local network. </li>
+                                        <li><b>Purpose :- </b> Used for communication between devices on the same local
+                                            network. </li>
+                                        <li><b>Assigment :- </b>Assigned by your router to devices like computers,
+                                            printers, and smartphones.</li>
+                                        <li><b>Reusability :- </b>The same private IP addresses (e.g., 192.168.1.1) can
+                                            be used by many different devices on different local networks worldwide.
+                                        </li>
+                                        <li><b>Common Ranges :- </b>Private IPv4 address ranges include 10.x.x.x,
+                                            172.16.x.x-172.31.x.x, and 192.168.x.x.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <br>
+                            <img src="/photo/internet5.png" alt="internet5 photo" height="300">
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div id="port">
+            <div>
+                <h3><u>Port Number</u></h3>
+                <p>Port numbers are numerical identifiers (0-65535) on a device that allow specific applications or
+                    services to receive data from a network, working in conjunction with the device's IP address. </p>
+            </div>
+            <div>
+                <p><b>How They Work</b></p>
+                <ol>
+                    <li>
+                        <p><b>IP Address :- </b>This identifies the specific device (the building) on the network</p>
+                    </li>
+                    <li>
+                        <p><b>Port Number :- </b> This identifies the particular application or service (the apartment
+                            number) on that device. </p>
+                    </li>
+                    <li>
+                        <p><b>Data Routing :- </b>When a data packet arrives at a device, the port number tells the
+                            operating system which application or process the data is intended for. </p>
+                    </li>
+                </ol>
+                <img src="/photo/internet6.png" alt="internet6 photo" height="400">
+            </div>
+        </div>
+        <hr>
+        <div id="lan">
+            <div>
+                <h3><u>Understanding LAN , Switch & Router</u></h3>
+                <p><b><u>Loacal Area Network(LAN)</u></b></p>
+                <p>
+                    A Local Area Network (LAN) connects devices like computers, printers, and servers within a small,
+                    confined area, such as a home, office, or campus, to enable resource sharing and communication.
+                </p>
+                <img src="/photo/internet7.png" alt="internet7 photo" height="400">
+            </div>
+            <br>
+            <div>
+                <h3><u>Switch</u></h3>
+                <p>
+                    The Switch is a network device that is used to segment the networks into different subnetworks
+                    called
+                    subnets or LAN segments. It is responsible for filtering and forwarding the packets between LAN
+                    segments based on MAC address.
+                    <br>
+                    <br>
+                    Switches have many ports, and when data arrives at any port, the destination address is examined
+                    first and some checks are also done and then it is processed to the devices. Different types of
+                    communication are supported here like unicast, multicast, and broadcast communication.
+                </p>
+                <img src="/photo/internet8.png" alt="internet8 photo" height="400" width="700">
+            </div>
+            <div>
+                <h3><u>Router</u></h3>
+                <p>
+                    A router receives and sends data on computer networks. Routers are sometimes confused with network
+                    hubs, modems, or network switches. However, routers can combine the functions of these components,
+                    and connect with these devices, to improve Internet access or help create business networks.
+                </p>
+            </div>
+            <div>
+                <b>How does a router work?</b>
+                <p>
+                    Routers guide and direct network data, using packets that contain various kinds of data—such as
+                    files, communications, and simple transmissions like web interactions.
+                    <br>
+                    The data packets have several layers, or sections, one of which carries identifying information such
+                    as sender, data type, size, and most importantly, the destination IP (Internet protocol) address.
+                    The router reads this layer, prioritizes the data, and chooses the best route to use for each
+                    transmission.
+                </p>
+            </div>
+        </div>
+        <hr>
+        <div id="webdev">
+            <div>
+                <h3><u>Web Development</u></h3>
+                <p>
+                    Web development is the process of building and maintaining websites or web applications. It's like
+                    constructing a building, but instead of bricks and mortar, you're using code. Web developers use
+                    various programming languages, tools, and frameworks to create everything from simple static
+                    websites to complex, dynamic web applications.
+                </p>
+            </div>
+            <div>
+                <h3>The Two Main Parts of Web Development: Front-End and Back-End</h3>
+                <ol>
+                    <li>Front-End Development (Client-Side)</li>
+                    <li>Back-End Development (Server-Side)</li>
+                </ol>
+            </div>
+            <div>
+                <ol>
+                    <div>
+                        <li>
+                            <h3>Front-End Development</h3>
+                            <p>
+                                Front-end development deals with everything that users interact with directly. It’s what
+                                you
+                                see on a website: buttons, images, text, videos, and everything else that makes the
+                                website
+                                functional and aesthetically pleasing.
+                                <br>
+                                <br>
+                                Front-end developers use languages like HTML, CSS, and JavaScript to create the layout,
+                                design, and interactive features of a website.
+                            </p>
+
+                            <div>
+                                <h3>Key Front-End Technologies:</h3>
+                                <ul>
+                                    <li>
+                                        <p>
+                                            <b>HTML (HyperText Markup Language) :- </b>This is the basic structure of
+                                            any webpage. It tells the browser what to display (like headings,
+                                            paragraphs, and images).
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            <b>CSS (Cascading Style Sheets) :- </b>Makes your webpage look good. It
+                                            controls the style, layout, and design of your HTML elements. For example,
+                                            it controls the color, fonts, and positioning of content on the page.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            <b>JavaScript :- </b>Adds interactivity to a webpage. It lets you create
+                                            dynamic content like pop-up messages, interactive forms, image sliders, and
+                                            even games. Without JavaScript, websites would be static and uninteresting.
+                                        </p>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <h3>Back-End Development</h3>
+                            <p>
+                                Back-end development is like the engine of a car. It's not something users directly see
+                                or interact with, but without it, nothing would work.
+                                <br>
+                                <br>
+                                Back-end developers work with servers, databases, and application logic to make sure
+                                that when you request information (like looking up a product on an e-commerce website),
+                                the correct data is retrieved and displayed quickly. They also make sure your data is
+                                securely stored and that everything on the server side is running efficiently.
+                            </p>
+
+                            <div>
+                                <h3>Key Back-End Technologies:</h3>
+                                <ul>
+                                    <li>
+                                        <p>
+                                            <b>Server :- </b>A server is where your website lives. It’s a powerful
+                                            computer that stores all the files, data, and information necessary for your
+                                            website to function.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            <b>Databases :- </b>Websites often need to store data like user profiles,
+                                            blog posts, or product inventories. Databases like MySQL, MongoDB, and
+                                            PostgreSQL keep all this information organized and accessible.
+                                        </p>
+                                    </li>
+                                    <li>
+                                        <p>
+                                            <b>Programming Languages :- </b>Back-end developers use programming
+                                            languages like PHP, Python, Ruby, and Java to create the logic that powers
+                                            the website. For example, when you log in to a website, the back-end code
+                                            checks your credentials and lets you in if everything matches.
+                                        </p>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </li>
+                    </div>
+                </ol>
+                <div>
+                    <h3>Full-Stack Development: Combining Both Worlds</h3>
+                    <p>
+                        If front-end is the face of a website and back-end is the engine, full-stack development is the
+                        person who knows how to build both. Full-stack developers are skilled in both front-end and
+                        back-end development and can create complete web applications on their own.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <button><a href="/index.html">&#8592;Back</a></button>
+        <button><a href="/basic.html">Next&#8594;</a></button>
+    </div>
+</body>
+
+</html>

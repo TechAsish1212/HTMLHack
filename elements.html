@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Elements</title>
+</head>
+
+<body>
+    <header>
+        <h1>HTML Elements</h1>
+        <hr>
+    </header>
+    <p><a href="index.html">Back to Home</a></p>
+    <hr>
+    <div>
+        <div>
+            <h2>HTML Meta Tags</h2>
+            <p>
+                The
+                <meta> tags in HTML provide metadata about the HTML document. Metadata is data (information) about data.
+                <meta> tags always go inside the document's
+
+                <head> tag and are typically used to specify the character set, page description, keywords, author, and
+                    other metadata.
+            </p>
+            <p>Below is an example HTML code snippet that includes various types of
+                <meta> tags commonly used:
+            </p>
+            <div>
+                <pre>
+                    &lt;!DOCTYPE html&gt;
+                    &lt;html lang="en"&gt;
+                    &lt;head&gt;
+                        &lt;meta charset="UTF-8"&gt;
+                        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                        &lt;meta http-equiv="X-UA-Compatible" content="ie=edge"&gt;
+                        &lt;meta name="description" content="This is a description of the web page"&gt;
+                        &lt;meta name="keywords" content="HTML, CSS, JavaScript"&gt;
+                        &lt;meta name="author" content="Your Name"&gt;
+                        &lt;title&gt;Document&lt;/title&gt;
+                    &lt;/head&gt;
+                    &lt;body&gt;
+                        &lt;!-- Your content here --&gt;
+                    &lt;/body&gt;
+                    &lt;/html&gt;
+                </pre>
+            </div>
+            <div>
+                <h2>Explanation of each meta tag:</h2>
+                <ol>
+                    <li>
+                        <b>Character Encoding (charset): </b>
+                        &lt;meta charset="UTF-8"&gt; sets the character encoding for the webpage. UTF-8 is the most
+                        common and recommended.
+                    </li>
+                    <li>
+                        <b>Viewport: </b>
+                        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt; sets the viewport
+                        to scale the page to the screen width, useful for responsive design.
+                    </li>
+                    <li>
+                        <b>IE Compatibility: </b>
+                        &lt;meta http-equiv="X-UA-Compatible" content="ie=edge"&gt; specifies that the page should be
+                        rendered using the latest rendering engine available on Internet Explorer.
+                    </li>
+                    <li>
+                        <b>Description: </b>
+                        &lt;meta name="description" content="This is a description of the web page"&gt; provides a brief
+                        description of the webpage, which search engines may use in search results.
+                    </li>
+                    <li>
+                        <b>Keywords: </b>
+                        &lt;meta name="keywords" content="HTML, CSS, JavaScript"&gt; specifies keywords for the webpage,
+                        which were historically used by search engines but are less relevant today.
+                    </li>
+                    <li>
+                        <b>Author: </b>
+                        &lt;meta name="author" content="Your Name"&gt; indicates the name of the author of the webpage.
+                    </li>
+                </ol>
+            </div>
+        </div>
+        <div>
+            <div>
+                <h2>How to add favicon in HTML?</h2>
+                <p>A favicon is a small icon that appears next to your website's title in browser tabs. It helps in
+                    branding and easy identification among multiple tabs.</p>
+                <img src="/photo/elements1.png" alt="">
+                <div>
+                    <h2>Step 1: Create/Choose Favicon</h2>
+                    <p>
+                        Make a square image, usually 16x16 or 32x32 pixels, in .ico format. You can create a favicon
+                        from <a href="https://favicon.io/">this website</a>.
+                    </p>
+                </div>
+                <div>
+                    <h2>Step 2: Upload Favicon</h2>
+                    <p>Place the .ico file in your website's root directory, where index.html is located.</p>
+                </div>
+                <div>
+                    <h2>Step 3: Update HTML</h2>
+                    <p>Insert the following code in the &lt;head&gt; section of your index.html file:</p>
+                    <pre>&lt;link rel="icon" href="favicon.ico" type="image/x-icon"&gt;</pre>
+                </div>
+                <div>
+                    <h2>Step 4: Test</h2>
+                    <p>Open your site in different browsers to make sure the favicon appears.</p>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div>
+            <div>
+                <h2>Link & Script Tags</h2>
+                <p>The &lt;link&gt; and &lt;script&gt; tags are essential elements within an HTML document's
+                    &lt;head&gt; section. They serve various purposes, like linking external stylesheets or including
+                    JavaScript files.</p>
+                <div>
+                    <h2>The &lt;link&gt; Tag</h2>
+                    <p>The &lt;link&gt; tag is commonly used to link external stylesheets to an HTML document. It's a
+                        self-closing tag, meaning it doesn't require a closing tag.</p>
+                    <p>Below is an example HTML code snippet that includes a &lt;link&gt; tag to link an external
+                        stylesheet:</p>
+                    &lt;link rel="stylesheet" type="text/css" href="styles.css"&gt;
+                </div>
+                <div>
+                    <h2>The &lt;script&gt; Tag</h2>
+                    <p>The &lt;script&gt; tag is used to include JavaScript code or files in an HTML document. Unlike
+                        the &lt;link&gt; tag, the &lt;script&gt; tag must be closed with a &lt;/script&gt; tag.</p>
+                    Below is an example HTML code snippet that includes a &lt;script&gt; tag to link an external
+                    JavaScript file: <br>
+                    &lt;script src="script.js" type="text/javascript"&gt;&lt;/script&gt;
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <button><a href="/forms.html">&#8592;Back</a></button>
+    <button><a href="/media.html">Next&#8594;</a></button>
+</body>
+
+</html>

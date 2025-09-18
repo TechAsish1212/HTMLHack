@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inline & Block Element</title>
+</head>
+
+<body>
+    <header>
+        <h1>Inline & Block Elements</h1>
+        <hr>
+    </header>
+    <p><a href="index.html">Back to Home</a></p>
+    <hr>
+    <div>
+        <!-- inline elements -->
+        <div>
+            <div>
+                <h2><u>HTML Inline Elements</u></h2>
+                <p>Inline Elements don't start on a new line. It only takes the width required to cover the content.</p>
+
+                <p>HTML elements are generally divided into two categories: Block-level and Inline elements.</p>
+                <img src="photo/block1.png" alt="block1" height="400">
+                <br>
+                <p>
+                    No matter what the width is, block elements will always start on a new line and take up the full
+                    available width of their container by default. This means they essentially claim all the horizontal
+                    space for themselves, pushing any content that comes after them to a new line. But the inline
+                    elements
+                    will fit snugly within the flow of other elements, taking up only as much width as their content
+                    requires.
+                </p>
+            </div>
+            <div>
+                <h2>What are Inline Elements?</h2>
+                <p>
+                    Inline elements do not start on a new line and only take up as much width as necessary. They are
+                    part of
+                    the flow within other elements.
+                    <br>
+                    Inline elements can contain other inline elements, but they generally should not contain block-level
+                    elements. For example, you could nest a <b>&lt;strong&gt;</b> (strong emphasis) element within a
+                    <b>&lt;span&gt;</b> (a generic inline container) element, like so:
+                    <br>
+                <p><b>&lt;span&gt;This is &lt;strong&gt;important&lt;/strong&gt; text.&lt;/span&gt;</b></p>
+                </p>
+            </div>
+            <div>
+                <h2>Common Inline Elements</h2>
+                <ul>
+                    <li><b>&lt;span&gt; :</b>A generic inline container for text</li>
+                    <li><b>&lt;a&gt; :</b>Defines a hyperlink</li>
+                    <li><b>&lt;strong&gt; :</b>Defines important text</li>
+                    <li><b>&lt;em&gt; :</b>Defines emphasized text</li>
+                    <li><b>&lt;img&gt; :</b> Embeds an image</li>
+                    <li><b>&lt;input&gt; :</b> Defines an input control</li>
+                </ul>
+            </div>
+            <div>
+                <h2>Styling Inline Elements</h2>
+                <p>
+                    You can use CSS to style inline elements. However, some properties like width and height may not
+                    apply.
+                    <br>
+                    Here is an exhaustive list of the most used Inline Elements:
+                </p>
+                <div>
+                    <ul>
+                        <li><b>&lt;a&gt;</b></li>
+                        <li><b>&lt;abbr&gt;</b></li>
+                        <li><b>&lt;acronym&gt;</b></li>
+                        <li><b>&lt;button&gt;</b></li>
+                        <li><b>&lt;br&gt;</b></li>
+                        <li><b>&lt;big&gt;</b></li>
+                        <li><b>&lt;bdo&gt;</b></li>
+                        <li><b>&lt;b&gt;</b></li>
+                        <li><b>&lt;cite&gt;</b></li>
+                        <li><b>&lt;code&gt;</b></li>
+                        <li><b>&lt;dfn&gt;</b></li>
+                        <li><b>&lt;i&gt;</b></li>
+                        <li><b>&lt;em&gt;</b></li>
+                        <li><b>&lt;img&gt;</b></li>
+                        <li><b>&lt;input&gt;</b></li>
+                        <li><b>&lt;kbd&gt;</b></li>
+                        <li><b>&lt;label&gt;</b></li>
+                        <li><b>&lt;object&gt;</b></li>
+                        <li><b>&lt;map&gt;</b></li>
+                        <li><b>&lt;tt&gt;</b></li>
+                        <li><b>&lt;time&gt;</b></li>
+                        <li><b>&lt;samp&gt;</b></li>
+                        <li><b>&lt;script&gt;</b></li>
+                        <li><b>&lt;select&gt;</b></li>
+                        <li><b>&lt;small&gt;</b></li>
+                        <li><b>&lt;span&gt;</b></li>
+                        <li><b>&lt;stronng&gt;</b></li>
+                        <li><b>&lt;sub&gt;</b></li>
+                        <li><b>&lt;sup&gt;</b></li>
+                        <li><b>&lt;textrea&gt;</b></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <!-- block elements -->
+        <div>
+            <div>
+                <h2><u>HTML Block Elements</u></h2>
+                <p>You already know about HTML inline elements. All HTML tags have specific display behavior: they are
+                    either block-level elements or inline elements.</p>
+            </div>
+            <div>
+                <h2>What are Block-level Elements?</h2>
+                <p>
+                    Block-level elements are those that start on a new line and take up the entire width of their
+                    container by default. They essentially claim all the horizontal space for themselves, pushing any
+                    content that comes after them to a new line.
+                </p>
+            </div>
+            <div>
+                <h2>Characteristics of Block-level Elements:</h2>
+                <ul>
+                    <li>Always start on a new line.</li>
+                    <li>Take up the full width available.</li>
+                    <li>Width and height can be controlled via CSS.</li>
+                    <li>Can contain other block-level as well as inline elements.</li>
+                </ul>
+            </div>
+            <div>
+                <h2>Common Block-level Elements:</h2>
+                <ul>
+                    <li><b>&lt;h1&gt;,&lt;h2&gt;,&lt;h3&gt;,&lt;h4&gt;,&lt;h5&gt;,&lt;h6&gt; -</b> Headings</li>
+                    <li><b>&lt;p&gt; - </b>Paragraphs</li>
+                    <li><b>&lt;hr&gt; - </b>Horizontal rule</li>
+                    <li><b>&lt;address&gt; - </b>Address information</li>
+                    <li><b>&lt;article&gt; - </b>Article content</li>
+                    <li><b>&lt;aside&gt; - </b>Sidebar content</li>
+                    <li><b>&lt;blockquote&gt; - </b>Block quotations</li>
+                    <li><b>&lt;canvas&gt; - </b>Drawing area</li>
+                    <li><b>&lt;dd&gt; - </b>Description in a description list</li>
+                    <li><b>&lt;div&gt; - </b>Generic container</li>
+                    <li><b>&lt;dl&gt; - </b>Description list</li>
+                    <li><b>&lt;dt&gt; - </b>Term in a description list</li>
+                    <li><b>&lt;fieldset&gt; - </b>Group of related form elements</li>
+                    <li><b>&lt;figcaption&gt; - </b>Caption for a figure</li>
+                    <li><b>&lt;figure&gt; - </b>Image or media with a caption</li>
+                    <li><b>&lt;footer&gt;</b>Footer of a section or page</li>
+                    <li><b>&lt;form&gt;</b>HTML form</li>
+                    <li><b>&lt;header&gt;</b>Header of a section or page</li>
+                    <li><b>&lt;li&gt; - </b>List item</li>
+                    <li><b>&lt;main&gt; - </b>Main content of a document</li>
+                    <li><b>&lt;nav&gt; - </b>Navigation links</li>
+                    <li><b>&lt;noscript&gt; - </b>Alternate content when JavaScript is not enabled</li>
+                    <li><b>&lt;ol&gt; - </b>Ordered list</li>
+                    <li><b>&lt;ul&gt; - </b>Unordered list</li>
+                    <li><b>&lt;pre&gt; - </b>Preformatted text</li>
+                    <li><b>&lt;section&gt; - </b>Standalone section in a document</li>
+                    <li><b>&lt;table&gt; - </b>Table</li>
+                    <li><b>&lt;video&gt; - </b>Video content</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <button><a href="/basic.html">&#8592;Back</a></button>
+    <button><a href="/list.html">Next&#8594;</a></button>
+</body>
+
+</html>

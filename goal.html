@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Definition lists</h1>
+    <dl>
+        <dt>Frontend</dt>
+        <dd>The frontend is built using React.js, which is responsible for how users interact with the application. It has a simple form where users can enter their name and email. When the form is submitted, React sends the data to the backend using the fetch API with a POST request. After submission, the new user is displayed on the screen along with the previously registered users. To keep the list updated, the frontend also fetches the user data from the backend using a GET request whenever the page loads. The frontend is basically the face of the app that users see and use, while the backend works in the background to process the data.</dd>
+        <dt>Backend</dt>
+        <dd>The backend is built with Node.js and Express.js. It acts like the brain of the application, handling requests and responses. In this setup, the backend has two main routes. The first one is a POST route (/api/users) that allows us to send user details like name and email from the frontend. The backend checks if both fields are provided and then stores the user in a mock database (an array for simplicity). The second route is a GET route (/api/users), which sends back all the stored users whenever the frontend requests them. This way, the backend handles data storage, validation, and communication with the frontend.</dd>
+    </dl>
+</body>
+</html>
